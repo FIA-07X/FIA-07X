@@ -1,11 +1,15 @@
 # Hello, I'm Sofia 👋
 
+### International Relations | Cybersecurity | National Security
+
 <table>
 <tr>
-<td width="40%" align="center" valign="top">
+<td width="100%" align="center">
 <img width="350" alt="Cybersecurity animated banner" src="https://github.com/user-attachments/assets/eff6e568-8083-4548-8081-11a45defe54b" />
 </td>
-<td width="60%" valign="top">
+</tr>
+<tr>
+<td width="100%">
 
 I'm an International Relations student at the University of California, Davis, concentrating on Peace and Security in Asia.
 
