@@ -1,7 +1,5 @@
 # Hello, I'm Sofia 👋
 
-### International Relations | Cybersecurity | National Security
-
 <table>
 <tr>
 <td width="40%" align="center" valign="top">
@@ -9,7 +7,7 @@
 </td>
 <td width="60%" valign="top">
 
-I'm an International Relations student at the University of California, Davis, concentrating on Peace and Security in Asia.
+I'm an # International Relations student at the University of California, Davis, concentrating on Peace and Security in Asia.
 
 My academic interests focus on the intersection of cybersecurity, international conflict, geopolitical competition, and national security.
 
