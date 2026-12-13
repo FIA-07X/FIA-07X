@@ -1,6 +1,4 @@
-# Hello, I'm Sofia 👋
-
-### International Relations | Cybersecurity | National Security
+# Hello, I'm Sofia 
 
 <table>
 <tr>
