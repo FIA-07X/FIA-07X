@@ -36,7 +36,7 @@
 │  MAJOR        : INTERNATIONAL RELATIONS / SECURITY STUDIES  │
 │  INSTITUTION  : UNIVERSITY OF CALIFORNIA, DAVIS             │
 │  SPECIALTY    : PEACE & SECURITY IN ASIA                    │
-│  INTERESTS    : CYBERSPACE / INTELLIGENCE / GEOPOLITICS     │
+│  INTERESTS    : CYBER SECURITY / INTELLIGENCE / GEOPOLITICS │
 └─────────────────────────────────────────────────────────────┘
 ```
 
