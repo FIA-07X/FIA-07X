@@ -36,7 +36,7 @@
 │                   PERSONNEL DATABASE                        │
 ├─────────────────────────────────────────────────────────────┤
 │  USER         : SOFIA                                       │
-│  IDENTIFIER   : FIA-07X                                      │
+│  IDENTIFIER   : FIA-07X                                     │
 │  MAJOR        : INTERNATIONAL RELATIONS / SECURITY STUDIES  │
 │  INSTITUTION  : UNIVERSITY OF CALIFORNIA, DAVIS             │
 │  SPECIALTY    : PEACE & SECURITY IN ASIA                    │
