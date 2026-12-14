@@ -12,7 +12,7 @@
 </h1>
 
 <p align="center">
-  <img width="1000" height="200" alt="1050112838128390022" src="https://github.com/user-attachments/assets/d91197a3-327a-43df-862b-cea55d8a1b04" />
+ <img width="2172" height="724" alt="Monochrome Dotted Map of Asia" src="https://github.com/user-attachments/assets/1b4bdbba-9b74-4b04-b0bd-ac5c13409678" />
 </p>
 
 <h3 align="center"> </h3>
