@@ -8,7 +8,7 @@
 -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=2500&pause=800&color=B9D7E8&center=true&vCenter=true&width=700&lines=FIA-07X;DIGITAL+INTELLIGENCE;CYBERSECURITY+%2F+GEOPOLITICS;WELCOME+TO+MY+NETWORK" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBMPlexMono&weight=700&size=32&duration=2500&pause=800&color=B9D7E8&center=true&vCenter=true&width=700&lines=FIA-07X;DIGITAL+INTELLIGENCE;CYBERSECURITY+%2F+GEOPOLITICS;WELCOME+TO+MY+NETWORK" />
 </h1>
 
 <p align="center">
