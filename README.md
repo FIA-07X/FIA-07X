@@ -11,18 +11,23 @@
   <img src="https://readme-typing-svg.demolab.com?font=ChakraPetch&weight=700&size=32&duration=2500&pause=800&color=B9D7E8&center=true&vCenter=true&width=700&lines=FIA-07X;DIGITAL+INTELLIGENCE;CYBERSECURITY+%2F+GEOPOLITICS;WELCOME+TO+MY+NETWORK" />
 </h1>
 
+<p align="center">
+  <img width="350" alt="Cybersecurity animated banner" src="https://github.com/user-attachments/assets/95cd7a39-a1fd-4646-b83a-d55f8e869054)" />
+</p>
+
+<h3 align="center"> </h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SYSTEM-ONLINE-DDE6ED?style=for-the-badge&labelColor=687989" />
   <img src="https://img.shields.io/badge/CLASSIFICATION-RESEARCH-E5DFF2?style=for-the-badge&labelColor=687989" />
-  <img src="https://img.shields.io/badge/IDENTIFIER-FIA--07X-DCEAF0?style=for-the-badge&labelColor=687989" />
+  <img src="https://img.shields.io/badge/IDENTIFIER-FIA--07x-DCEAF0?style=for-the-badge&labelColor=687989" />
 </p>
 
 ---
 
 <div align="center">
 
-
+`◈ DIGITAL IDENTITY // PERSONNEL DATABASE ◈`
 
 </div>
 
@@ -30,13 +35,10 @@
 ┌─────────────────────────────────────────────────────────────┐
 │                   PERSONNEL DATABASE                        │
 ├─────────────────────────────────────────────────────────────┤
-│  USER         : SOFIA                                       │
-│  IDENTIFIER   : FIA-07X                                     │
 │  MAJOR        : INTERNATIONAL RELATIONS / SECURITY STUDIES  │
 │  INSTITUTION  : UNIVERSITY OF CALIFORNIA, DAVIS             │
 │  SPECIALTY    : PEACE & SECURITY IN ASIA                    │
 │  INTERESTS    : CYBERSPACE / INTELLIGENCE / GEOPOLITICS     │
-│  STATUS       : ACTIVE                                      │
 └─────────────────────────────────────────────────────────────┘
 ```
 
