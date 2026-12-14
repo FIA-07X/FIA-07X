@@ -15,7 +15,7 @@
   <img width="350" alt="Cybersecurity animated banner" src="https://github.com/user-attachments/assets/eff6e568-8083-4548-8081-11a45defe54b" />
 </p>
 
-<h3 align="center">◈ DIGITAL IDENTITY // FIA-07X ◈</h3>
+<h3 align="center"> </h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SYSTEM-ONLINE-DDE6ED?style=for-the-badge&labelColor=687989" />
