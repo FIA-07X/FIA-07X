@@ -18,9 +18,9 @@
 <h3 align="center"> </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-DDE6ED?style=for-the-badge&labelColor=687989" />
-  <img src="https://img.shields.io/badge/CLASSIFICATION-RESEARCH-E5DFF2?style=for-the-badge&labelColor=687989" />
-  <img src="https://img.shields.io/badge/IDENTIFIER-FIA--07x-DCEAF0?style=for-the-badge&labelColor=687989" />
+  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-FFFFFF?style=for-the-badge&labelColor=000000" />
+<img src="https://img.shields.io/badge/CLASSIFICATION-RESEARCH-FFFFFF?style=for-the-badge&labelColor=000000" />
+<img src="https://img.shields.io/badge/IDENTIFIER-FIA--07x-FFFFFF?style=for-the-badge&labelColor=000000" />
 </p>
 
 ---
