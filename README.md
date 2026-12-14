@@ -8,7 +8,7 @@
 -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=ChakraPetch&weight=700&size=32&duration=2500&pause=800&color=B9D7E8&center=true&vCenter=true&width=700&lines=FIA-07X;DIGITAL+INTELLIGENCE;CYBERSECURITY+%2F+GEOPOLITICS;WELCOME+TO+MY+NETWORK" />
+  <img src="https://readme-typing-svg.demolab.com?font=ChakraPetch&weight=700&size=32&duration=2500&pause=800&color=B9D7E8&center=true&vCenter=true&width=700&lines=FIA-07X;INTELLIGENCE;CYBERSECURITY+%2F+GEOPOLITICS" />
 </h1>
 
 <p align="center">
@@ -26,8 +26,6 @@
 ---
 
 <div align="center">
-
-`◈ DIGITAL IDENTITY // PERSONNEL DATABASE ◈`
 
 </div>
 
@@ -52,17 +50,7 @@ I'm particularly interested in how cyberspace has transformed the strategic land
 
 I approach cybersecurity not only as a technical discipline, but as a critical dimension of modern geopolitical competition.
 
-### `02. INTELLIGENCE DIVISION // RESEARCH INTERESTS`
-
-<table>
-<tr><td>01</td><td><b>CYBER WARFARE</b><br/>State-sponsored cyber operations, digital conflict, and offensive and defensive cyber capabilities.</td></tr>
-<tr><td>02</td><td><b>GEOPOLITICAL COMPETITION</b><br/>Strategic rivalry, technological supremacy, and the changing balance of international power.</td></tr>
-<tr><td>03</td><td><b>INTELLIGENCE & SECURITY</b><br/>Digital intelligence, information gathering, surveillance, and national security.</td></tr>
-<tr><td>04</td><td><b>EMERGING TECHNOLOGIES</b><br/>Artificial intelligence, technological innovation, and the future of warfare.</td></tr>
-<tr><td>05</td><td><b>ASIAN SECURITY STUDIES</b><br/>Regional security dynamics, strategic competition, and international relations in Asia.</td></tr>
-</table>
-
-### `03. TECHNICAL DIVISION // SYSTEM DEVELOPMENT`
+### `02. TECHNICAL // SYSTEM DEVELOPMENT`
 
 ```yaml
 environment:
@@ -85,6 +73,17 @@ environment:
 
   development_status: IN_PROGRESS
 ```
+
+### `03. RESEARCH INTERESTS`
+
+<table>
+<tr><td>01</td><td><b>CYBER WARFARE</b><br/>State-sponsored cyber operations, digital conflict, and offensive and defensive cyber capabilities.</td></tr>
+<tr><td>02</td><td><b>GEOPOLITICAL COMPETITION</b><br/>Strategic rivalry, technological supremacy, and the changing balance of international power.</td></tr>
+<tr><td>03</td><td><b>INTELLIGENCE & SECURITY</b><br/>Digital intelligence, information gathering, surveillance, and national security.</td></tr>
+<tr><td>04</td><td><b>EMERGING TECHNOLOGIES</b><br/>Artificial intelligence, technological innovation, and the future of warfare.</td></tr>
+<tr><td>05</td><td><b>ASIAN SECURITY STUDIES</b><br/>Regional security dynamics, strategic competition, and international relations in Asia.</td></tr>
+</table>
+
 
 ### `04. FIELD OPERATIONS // PROJECTS`
 
