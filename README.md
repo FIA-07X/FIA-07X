@@ -11,11 +11,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=ChakraPetch&weight=700&size=32&duration=2500&pause=800&color=B9D7E8&center=true&vCenter=true&width=700&lines=FIA-07X;DIGITAL+INTELLIGENCE;CYBERSECURITY+%2F+GEOPOLITICS;WELCOME+TO+MY+NETWORK" />
 </h1>
 
-<p align="center">
-  <img width="350" alt="Cybersecurity animated banner" src="https://github.com/user-attachments/assets/eff6e568-8083-4548-8081-11a45defe54b" />
-</p>
-
-<h3 align="center"> </h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SYSTEM-ONLINE-DDE6ED?style=for-the-badge&labelColor=687989" />
