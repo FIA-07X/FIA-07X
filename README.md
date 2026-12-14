@@ -22,7 +22,7 @@
 
 <div align="center">
 
-`◈ DIGITAL IDENTITY // PERSONNEL DATABASE ◈`
+
 
 </div>
 
