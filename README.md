@@ -91,12 +91,7 @@ environment:
 
 ### `04. FIELD OPERATIONS // PROJECTS`
 
-> Documenting the process. Building the skills. Understanding the systems.
-
-- **Cybersecurity Labs** — Hands-on exercises and technical experimentation.
-- **Network Research** — Exploring network architecture, protocols, and security.
-- **System Administration** — Working with operating systems and computer infrastructure.
-- **Technical Documentation** — Research notes, lab walkthroughs, and knowledge repositories.
+> Comming soon :p
 
 <p align="center">
   <i>.</i>
