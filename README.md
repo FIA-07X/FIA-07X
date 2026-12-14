@@ -12,7 +12,7 @@
 </h1>
 
 <p align="center">
-  <img width="350" alt="Cybersecurity animated banner" src="https://github.com/user-attachments/assets/95cd7a39-a1fd-4646-b83a-d55f8e869054)" />
+  <img width="1456" height="816" alt="1050112838128390022" src="https://github.com/user-attachments/assets/d91197a3-327a-43df-862b-cea55d8a1b04" />
 </p>
 
 <h3 align="center"> </h3>
