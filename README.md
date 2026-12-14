@@ -23,13 +23,8 @@
 <img src="https://img.shields.io/badge/IDENTIFIER-FIA--07x-FFFFFF?style=for-the-badge&labelColor=000000" />
 </p>
 
----
-
 <div align="center">
-
-</div>
-
-```text
+  <pre style="background-color:#000000; color:#FFFFFF; padding:20px; border:1px solid #FFFFFF; text-align:left;">
 ┌─────────────────────────────────────────────────────────────┐
 │                   PERSONNEL DATABASE                        │
 ├─────────────────────────────────────────────────────────────┤
@@ -38,7 +33,8 @@
 │  SPECIALTY    : PEACE & SECURITY IN ASIA                    │
 │  INTERESTS    : CYBER SECURITY / INTELLIGENCE / GEOPOLITICS │
 └─────────────────────────────────────────────────────────────┘
-```
+  </pre>
+</div>
 
 ### `01. ABOUT`
 
