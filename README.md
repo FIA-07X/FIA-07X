@@ -40,11 +40,9 @@
 
 I'm Sofia, an International Relations student at the **University of California, Davis**, concentrating on Peace and Security in Asia.
 
-My academic interests center on the evolving relationship between technology, international conflict, and state power.
+My academic interests center on the evolving relationship between technology, international conflict, and state power.My interests extend from the technical dimensions of cybersecurity, including network security, cyber defense, and digital intelligence, to their broader applications in geopolitical competition, information warfare, and national security. 
 
-I'm particularly interested in how cyberspace has transformed the strategic landscape of international relations — from cyber operations and digital intelligence to information warfare and the growing militarization of emerging technologies.
-
-I approach cybersecurity not only as a technical discipline, but as a critical dimension of modern geopolitical competition.
+Outside of my academic and professional interests, I enjoy exploring the intersection of emerging energy technologies, sustainability, and technological resilience.
 
 ### `02. TECHNICAL // SYSTEM DEVELOPMENT`
 
